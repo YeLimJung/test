@@ -1,0 +1,9 @@
+streamlit
+pandas
+rapidfuzz
+langchain-community
+langchain-core
+faiss-cpu
+sentence-transformers
+huggingface_hub
+openpyxl
